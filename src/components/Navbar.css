@@ -1,0 +1,12 @@
+.navbar-brand {
+  font-size: 22px;
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  font-weight: 500;
+}
+
+.btn-primary {
+  border-radius: 20px;
+}

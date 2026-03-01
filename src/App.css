@@ -1,0 +1,12 @@
+.product-img {
+  height: 250px;     
+  object-fit: cover; 
+}
+.product-card {
+  transition: 0.3s;
+  border-radius: 12px;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
